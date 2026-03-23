@@ -1,0 +1,41 @@
+{
+  "id": "task-id",
+  "title": "Task title",
+  "goal": "What real problem this task is solving",
+  "value": "Why this matters to the mainline goal",
+  "deliverable": "Artifact path or delivery description",
+  "acceptance_criteria": [
+    "Acceptance criterion 1",
+    "Acceptance criterion 2"
+  ],
+  "verification": {
+    "method": "How completion is verified",
+    "artifact": "Artifact path",
+    "command": "Optional verification command"
+  },
+  "started_at": "YYYY-MM-DD HH:mm Timezone",
+  "checkpoints": [
+    {
+      "time": "YYYY-MM-DD HH:mm Timezone",
+      "expected_output": "What should exist by this checkpoint"
+    }
+  ],
+  "deadline": "YYYY-MM-DD HH:mm Timezone",
+  "subtasks": [
+    {
+      "id": "subtask-id",
+      "title": "Subtask title",
+      "goal": "Subtask goal",
+      "deliverable": "Sub-artifact",
+      "verification": "How to verify this subtask",
+      "status": "pending"
+    }
+  ],
+  "blocked_by": [],
+  "last_update": "YYYY-MM-DD HH:mm Timezone",
+  "next_task": {
+    "id": "next-task-id",
+    "title": "Next task title",
+    "trigger": "Condition that creates the next task"
+  }
+}

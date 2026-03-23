@@ -1,0 +1,54 @@
+{
+  "id": "investment-realtime-monitor-v1",
+  "title": "Investment realtime monitor spec",
+  "goal": "Turn market dislocations and major macro/news events into interrupt-worthy alerts with action suggestions.",
+  "value": "Directly supports an investment mainline where missing a market shock is more costly than delaying background system work.",
+  "deliverable": "scripts/astack/realtime_monitor_spec.md",
+  "acceptance_criteria": [
+    "Spec lists interrupt-worthy event classes",
+    "Spec defines data sources and filters",
+    "Spec defines alert format: event / importance / portfolio impact / suggested action"
+  ],
+  "verification": {
+    "method": "Check that the markdown spec exists and contains the required sections",
+    "artifact": "scripts/astack/realtime_monitor_spec.md",
+    "command": "test -f scripts/astack/realtime_monitor_spec.md"
+  },
+  "started_at": "2026-03-23 22:50 Asia/Shanghai",
+  "checkpoints": [
+    {
+      "time": "2026-03-23 22:58 Asia/Shanghai",
+      "expected_output": "Section outline plus interrupt-worthy event list"
+    },
+    {
+      "time": "2026-03-23 23:10 Asia/Shanghai",
+      "expected_output": "Sources, filters, and output contract drafted"
+    }
+  ],
+  "deadline": "2026-03-23 23:24 Asia/Shanghai",
+  "subtasks": [
+    {
+      "id": "rtm-1",
+      "title": "Define interrupt-worthy events",
+      "goal": "Create a finite list of events worth interrupting the user for",
+      "deliverable": "Spec section 1",
+      "verification": "Contains at least 5 event classes",
+      "status": "pending"
+    },
+    {
+      "id": "rtm-2",
+      "title": "Define sources and filtering",
+      "goal": "Prevent stale news and low-quality signals from firing alerts",
+      "deliverable": "Spec section 2",
+      "verification": "Contains sources, filters, and severity logic",
+      "status": "pending"
+    }
+  ],
+  "blocked_by": [],
+  "last_update": "2026-03-23 22:50 Asia/Shanghai",
+  "next_task": {
+    "id": "realtime-monitor-runbook-v1",
+    "title": "Realtime monitor runbook",
+    "trigger": "Create after spec passes acceptance criteria"
+  }
+}
